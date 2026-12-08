@@ -1,6 +1,6 @@
 # OwlTech Auth - MFA Fatigue Security Lab
 
-An interactive classroom demo that shows how MFA "push fatigue" attacks work and how number matching and rate limiting help stop them. Built with plain HTML, CSS and JavaScript, and styled to match the OwlTech File Manager from CS 3502 Project 3.
+An interactive classroom demo for CS 4626 that shows how MFA "push fatigue" attacks work and how number matching and rate limiting help stop them. Built with plain HTML, CSS and JavaScript.
 
 > Everything in this demo is simulated in the browser. There are no real accounts, no real authentication and no network requests.
 
